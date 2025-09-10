@@ -1,0 +1,14 @@
+.bg-header {
+    background-image: url(./assets/img/header-img.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: #2fa6c6;
+}
+
+header {
+    height: 540px;
+}
+
+#szolgaltatasok, #akcio {
+    background-color: #c2eefb;
+}
